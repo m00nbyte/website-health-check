@@ -53,11 +53,19 @@ export default function RootLayout({
             <body className={`bg-stone-900 ${firaSans.className} ${firaMono.variable} h-full flex flex-col`}>
                 <main className="flex-grow">{children}</main>
                 <CTABanner variant="float" message="Need Help?" className="mt-2" />
-                <footer className="flex-shrink-0 bg-stone-900 text-stone-400 py-4 text-center text-xs">
-                    &copy; {new Date().getFullYear()} by{' '}
-                    <Link href="https://moonbyte.at/" target="_blank" className="underline">
-                        m00nbyte
-                    </Link>
+                <footer className="bg-stone-900 border-t border-stone-800 py-8 mt-12">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-stone-400">
+                        <p>
+                            &copy; {new Date().getFullYear()} by{' '}
+                            <Link
+                                href="https://moonbyte.at/"
+                                target="_blank"
+                                className="underline text-emerald-400 hover:text-emerald-300"
+                            >
+                                m00nbyte
+                            </Link>
+                        </p>
+                    </div>
                 </footer>
             </body>
         </html>
